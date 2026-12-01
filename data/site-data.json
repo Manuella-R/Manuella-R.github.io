@@ -726,6 +726,16 @@
   ],
   "experience": [
     {
+      "title": "Part-time Coding Instructor ",
+      "icon": "fa fa-briefcase",
+      "period": "Oct 2026 - Nov 2026",
+      "pointsLabel": "What I did:",
+      "points": [
+        "Taught children the basics of coding and introduced them to technology in a fun, beginner-friendly way.",
+        "Explained technical concepts in simple, age-appropriate language and encouraged curiosity and problem solving."
+      ]
+    },
+    {
       "icon": "fa fa-handshake",
       "title": "Cultural Volunteer & Liaison",
       "period": "2024 - Sept 2026 | Embassy of Japan in Kenya",
@@ -758,16 +768,6 @@
         "Diagnosed and resolved technical issues to minimize downtime in a live media environment",
         "Learned and adapted quickly to a range of internal tools, systems and platforms",
         "Communicated technical updates clearly to non-technical colleagues and stakeholders"
-      ]
-    },
-    {
-      "title": "Part-time Coding Instructor ",
-      "icon": "fa fa-briefcase",
-      "period": "Oct 2026 - Nov 2026",
-      "pointsLabel": "What I did:",
-      "points": [
-        "Taught children the basics of coding and introduced them to technology in a fun, beginner-friendly way.",
-        "Explained technical concepts in simple, age-appropriate language and encouraged curiosity and problem solving."
       ]
     }
   ],
