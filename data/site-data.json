@@ -726,15 +726,15 @@
   ],
   "experience": [
     {
-      "icon": "fa fa-briefcase",
-      "title": "Information Technology Intern",
-      "period": "Jan 2025 - Mar 2025 | Royal Media Services Limited",
+      "icon": "fa fa-handshake",
+      "title": "Cultural Volunteer & Liaison",
+      "period": "2024 - Sept 2026 | Embassy of Japan in Kenya",
       "pointsLabel": "What I did:",
       "points": [
-        "Provided system administration and troubleshooting support across the organization's IT infrastructure",
-        "Diagnosed and resolved technical issues to minimize downtime in a live media environment",
-        "Learned and adapted quickly to a range of internal tools, systems and platforms",
-        "Communicated technical updates clearly to non-technical colleagues and stakeholders"
+        "Represented the Embassy at public events, including the Ambassador's Judo Cup",
+        "Coordinated volunteer teams and on-the-ground logistics for embassy-hosted cultural events",
+        "Educated guests and the wider community on Japanese culture and etiquette",
+        "Built and maintained relationships with community members and partner organizations"
       ]
     },
     {
@@ -749,15 +749,25 @@
       ]
     },
     {
-      "icon": "fa fa-handshake",
-      "title": "Cultural Volunteer & Liaison",
-      "period": "2024 - Sept 2026 | Embassy of Japan in Kenya",
+      "icon": "fa fa-briefcase",
+      "title": "Information Technology Intern",
+      "period": "Jan 2025 - Mar 2025 | Royal Media Services Limited",
       "pointsLabel": "What I did:",
       "points": [
-        "Represented the Embassy at public events, including the Ambassador's Judo Cup",
-        "Coordinated volunteer teams and on-the-ground logistics for embassy-hosted cultural events",
-        "Educated guests and the wider community on Japanese culture and etiquette",
-        "Built and maintained relationships with community members and partner organizations"
+        "Provided system administration and troubleshooting support across the organization's IT infrastructure",
+        "Diagnosed and resolved technical issues to minimize downtime in a live media environment",
+        "Learned and adapted quickly to a range of internal tools, systems and platforms",
+        "Communicated technical updates clearly to non-technical colleagues and stakeholders"
+      ]
+    },
+    {
+      "title": "Part-time Coding Instructor ",
+      "icon": "fa fa-briefcase",
+      "period": "Oct 2026 - Nov 2026",
+      "pointsLabel": "What I did:",
+      "points": [
+        "Taught children the basics of coding and introduced them to technology in a fun, beginner-friendly way.",
+        "Explained technical concepts in simple, age-appropriate language and encouraged curiosity and problem solving."
       ]
     }
   ],
